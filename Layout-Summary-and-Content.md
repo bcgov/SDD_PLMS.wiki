@@ -26,6 +26,7 @@
 * Automated data-driven decision making, AI
 
 # Process Automation
+* Automate Production
 
 # Production
 * Quality Consult Review
