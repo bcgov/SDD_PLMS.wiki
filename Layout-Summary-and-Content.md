@@ -1,19 +1,28 @@
-* Ad hoc Analysis
+# Ad hoc Analysis
 
-* Projects
-    * Data Architecture: 
-        * Data Foundation: Dimensional modeling of CDW data for Data Story and Advance Analytics
-        * Data curation: ETL data into model sitting on PLMS_User schema
-    * Historical Analytics: Reporting, Dashboarding, KPI
-        * Data Story: Research Questions
-    * Explanatory Analytics: Inferential statistics, Experimentation, Analytical Modelling
-    * Predictive Analysis: ML, Optimization, Forecasting
-    * Prescriptive Analytics: Automated data-driven decision making, AI
+# Projects
 
-* Process Automation
+## Data Architecture: 
 
-* Production
-    * Quality Consult Review
-    * Student Loan Match
+### Data Foundation: 
+* Dimensional modeling of CDW data for Data Story and Advance Analytics
 
-* Metadata Management
+### Data curation: 
+* ETL data into model dimensional model emerged on PLMS_User schema
+
+## Historical Analytics: Reporting, Dashboarding, KPI
+### Data Story: Research Questions
+
+## Explanatory Analytics: Inferential statistics, Experimentation, Analytical Modelling
+
+## Predictive Analysis: ML, Optimization, Forecasting
+
+## Prescriptive Analytics: Automated data-driven decision making, AI
+
+# Process Automation
+
+# Production
+    ## Quality Consult Review
+    ## Student Loan Match
+
+# Metadata Management
