@@ -2,10 +2,10 @@
 
 * Projects
     * Data Architecture: 
-        * dimensional modeling
-        * Data curation
+        * Data Foundation: Dimensional modeling of CDW data for Data Story and Advance Analytics
+        * Data curation: ETL data into model sitting on PLMS_User schema
     * Historical Analytics: Reporting, Dashboarding, KPI
-        * Data Story
+        * Data Story: Research Questions
     * Explanatory Analytics: Inferential statistics, Experimentation, Analytical Modelling
     * Predictive Analysis: ML, Optimization, Forecasting
     * Prescriptive Analytics: Automated data-driven decision making, AI
