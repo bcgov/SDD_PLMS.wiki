@@ -12,8 +12,9 @@
 ### Data curation: 
 * ETL data into model dimensional model emerged on PLMS_User schema
 
-## Historical Analytics: Reporting, Dashboarding, KPI
-### Data Story: Research Questions
+## Historical Analytics: 
+### Reporting, Dashboarding, KPI
+* Data Story: Research Questions
 
 ## Explanatory Analytics: 
 * Inferential statistics, Experimentation, Analytical Modelling
