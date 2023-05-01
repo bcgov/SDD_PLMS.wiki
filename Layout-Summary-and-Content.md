@@ -1,4 +1,6 @@
 # Ad hoc Analysis
+* Sanction Analysis
+* CERB/EI
 
 # Projects
 
@@ -13,16 +15,19 @@
 ## Historical Analytics: Reporting, Dashboarding, KPI
 ### Data Story: Research Questions
 
-## Explanatory Analytics: Inferential statistics, Experimentation, Analytical Modelling
+## Explanatory Analytics: 
+* Inferential statistics, Experimentation, Analytical Modelling
 
-## Predictive Analysis: ML, Optimization, Forecasting
+## Predictive Analysis: 
+* ML, Optimization, Forecasting
 
-## Prescriptive Analytics: Automated data-driven decision making, AI
+## Prescriptive Analytics: 
+* Automated data-driven decision making, AI
 
 # Process Automation
 
 # Production
-    ## Quality Consult Review
-    ## Student Loan Match
+* Quality Consult Review
+* Student Loan Match
 
 # Metadata Management
