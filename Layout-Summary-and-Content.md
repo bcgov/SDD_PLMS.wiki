@@ -13,4 +13,4 @@
     * QCS
     * Student Loan Match
 
-* metadata Management
+* Metadata Management
