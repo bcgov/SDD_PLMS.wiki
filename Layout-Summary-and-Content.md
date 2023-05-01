@@ -5,7 +5,7 @@
         * Data Story
     * Advance Analytics
         * Predictive Analysis/ML
-    * Process Automation
+* Process Automation
 
 * Production
     * QCS
