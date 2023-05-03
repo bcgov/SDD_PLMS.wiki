@@ -5,7 +5,7 @@
 
 # Projects
 
-## Data Architecture
+## <ins> Data Architecture </ins>
 
 ### Data Foundation: 
 * Dimensional modeling of CDW data for Data Story and Advance Analytics
@@ -14,10 +14,11 @@
 * ETL data into model dimensional model emerged on PLMS_User schema
 #
 
-## Metadata Management
+## <ins> Metadata Management </ins>
 #
 
-## Data Analytics
+## <ins> Data Analytics </ins>
+
 ### Historical Analytics: 
 * Reporting, Dashboarding, KPI
 * Data Story: Research Questions
@@ -32,7 +33,7 @@
 * Automated data-driven decision making, AI
 #
 
-## Process Automation
+## <ins> Process Automation </ins>
 * Automate Production
 #
 
