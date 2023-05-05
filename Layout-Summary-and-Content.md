@@ -4,6 +4,7 @@
 
 # Projects
 
+## Metadata Management
 ## Data Architecture: 
 
 ### Data Foundation: 
@@ -32,4 +33,3 @@
 * Quality Consult Review
 * Student Loan Match
 
-# Metadata Management
