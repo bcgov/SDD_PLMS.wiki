@@ -5,7 +5,10 @@
 # Projects
 
 ## Metadata Management
+#
+
 ## Data Architecture: 
+#
 
 ### Data Foundation: 
 * Dimensional modeling of CDW data for Data Story and Advance Analytics
