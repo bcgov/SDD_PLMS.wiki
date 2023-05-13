@@ -1,9 +1,9 @@
 
-# Ad hoc Analysis
+# [ Ad hoc Analysis](https://github.com/bcgov/SDD_PLMS/tree/main/1_AdHoc_Analysis)
 * Sanction Analysis
 * CERB/EI
 #
-# Projects
+# [Projects](https://github.com/bcgov/SDD_PLMS/tree/main/2_Projects)
 ## <ins> Data Architecture </ins>
 ### Data Foundation: 
 * Dimensional modeling of CDW data for Data Story and Advance Analytics
@@ -26,6 +26,6 @@
 ## <ins> Process Automation </ins>
 * Automate Production
 #
-# Production
+# [Production](https://github.com/bcgov/SDD_PLMS/tree/main/3_Productions)
 * Quality Consult Review
 * Student Loan Match
