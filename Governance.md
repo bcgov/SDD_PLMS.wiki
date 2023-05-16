@@ -54,26 +54,52 @@ To review the Policy Framework for the use of GitHub within the government, plea
 ## Quality Standards
 
 ### Consistent Code Formatting: 
-* > Maintain a consistent code formatting style throughout your repository. 
-* > Follow established coding conventions or use a code formatter, such as Prettier or Black, to ensure uniformity. Consistent formatting enhances code readability and makes collaboration easier.
+> * Maintain a consistent code formatting style throughout your repository. 
+> * Follow established coding conventions or use a code formatter, such as Prettier or Black, to ensure uniformity. 
+> * Consistent formatting enhances code readability and makes collaboration easier.
 
-Modular and Readable Code: Write code that is modular, well-structured, and easy to understand. Use meaningful variable and function names, add comments where necessary, and break down complex tasks into smaller, more manageable functions or classes. This promotes code maintainability and helps others comprehend and modify the codebase.
+### Modular and Readable Code: 
+* Write code that is modular, well-structured, and easy to understand. 
+* Use meaningful variable and function names, add comments where necessary, and break down complex tasks into smaller, more manageable functions or classes. This promotes code maintainability and helps others comprehend and modify the codebase.
 
-Version Control Best Practices: Utilize version control effectively by committing changes frequently and using descriptive commit messages. Avoid committing large and unrelated changes in a single commit. Consider branching strategies like feature branching or GitFlow to manage and track different development efforts.
+### Version Control Best Practices: 
+> * Utilize version control effectively by committing changes frequently and using descriptive commit messages.
+> * Avoid committing large and unrelated changes in a single commit. 
+> * Consider branching strategies like feature branching or GitFlow to manage and track different development efforts.
 
-Testing and Continuous Integration: Incorporate automated testing into your development workflow. Write unit tests and integration tests to verify the correctness of your code. Integrate continuous integration (CI) tools like Travis CI or GitHub Actions to automatically run tests, perform code analysis, and ensure code quality on every commit.
+### Testing and Continuous Integration: 
+> * Incorporate automated testing into your development workflow. 
+> * Write unit tests and integration tests to verify the correctness of your code. 
+> * Integrate continuous integration (CI) tools like Travis CI or GitHub Actions to automatically run tests, perform code analysis, and ensure code quality on every commit.
 
-Documentation: Document your code, project structure, and setup instructions in a clear and concise manner. Include a README file that provides an overview of the project, installation steps, usage instructions, and any relevant information for contributors or users. Proper documentation makes it easier for others to understand and contribute to your project.
+### Documentation: 
+> * Document your code, project structure, and setup instructions in a clear and concise manner. 
+> * Include a README file that provides an overview of the project, installation steps, usage instructions, and any relevant information for contributors or users. 
+> * Proper documentation makes it easier for others to understand and contribute to your project.
 
-Code Reviews: Encourage and participate in code reviews. Reviewing each other's code helps identify bugs, improve code quality, and share knowledge. Provide constructive feedback, suggest improvements, and ensure that changes align with project standards and requirements.
+### Code Reviews: 
+> * Encourage and participate in code reviews. 
+> * Reviewing each other's code helps identify bugs, improve code quality, and share knowledge.
+> * Provide constructive feedback, suggest improvements, and ensure that changes align with project standards and requirements.
 
-Issue Tracking: Use GitHub's issue tracking system to manage and track bugs, feature requests, and other tasks. Clearly describe issues, assign them to appropriate team members, and keep them updated. Prioritize and address issues in a timely manner to maintain a healthy development cycle.
+### Issue Tracking: 
+> * Use GitHub's issue tracking system to manage and track bugs, feature requests, and other tasks. 
+> * Clearly describe issues, assign them to appropriate team members, and keep them updated. Prioritize and address issues in a timely manner to maintain a healthy development cycle.
 
-Security Considerations: Follow security best practices when using GitHub. Avoid committing sensitive information, such as passwords or API keys, to repositories. Utilize secrets management features provided by GitHub or external tools. Regularly update dependencies to address security vulnerabilities.
+### Security Considerations: 
+> * Follow security best practices when using GitHub. 
+> * Avoid committing sensitive information, such as passwords or API keys, to repositories. 
+> * Utilize secrets management features provided by GitHub or external tools. 
+> * Regularly update dependencies to address security vulnerabilities.
 
-Licensing: Choose an appropriate open-source license for your project and clearly specify it in your repository. Understand the terms and conditions of the license and ensure compliance with the chosen license throughout the project.
+### Licensing: 
+> * Choose an appropriate open-source license for your project and clearly specify it in your repository. 
+> * Understand the terms and conditions of the license and ensure compliance with the chosen license throughout the project.
 
-Community Engagement: Foster a positive and inclusive community around your project. Be responsive to issues, pull requests, and discussions. Encourage open communication, respect diverse opinions, and provide clear guidelines for contributing.
+Community Engagement: 
+> * Foster a positive and inclusive community around your project. 
+> * Be responsive to issues, pull requests, and discussions. 
+> * Encourage open communication, respect diverse opinions, and provide clear guidelines for contributing.
 
 ## Access Control
 ## Documentation Standards
