@@ -59,8 +59,8 @@ To review the Policy Framework for the use of GitHub within the government, plea
 > * Consistent formatting enhances code readability and makes collaboration easier.
 
 ### Modular and Readable Code: 
-* Write code that is modular, well-structured, and easy to understand. 
-* Use meaningful variable and function names, add comments where necessary, and break down complex tasks into smaller, more manageable functions or classes. This promotes code maintainability and helps others comprehend and modify the codebase.
+> * Write code that is modular, well-structured, and easy to understand. 
+> * Use meaningful variable and function names, add comments where necessary, and break down complex tasks into smaller, more manageable functions or classes. This promotes code maintainability and helps others comprehend and modify the codebase.
 
 ### Version Control Best Practices: 
 > * Utilize version control effectively by committing changes frequently and using descriptive commit messages.
