@@ -128,13 +128,13 @@ Coding standards help maintain consistency and readability in the codebase and a
 
 > * **Report Security Vulnerabilities**: If you discover a security vulnerability in GitHub, promptly report it to GitHub's security team and follow their responsible disclosure process. This helps protect the community and allows for timely mitigation.
 
-### Indentation and Formatting: Specify the preferred indentation style (spaces or tabs) and the number of spaces or tabs to be used for indentation. Consistently format code blocks, statements, and function definitions to enhance readability.
+### Indentation and Formatting: Use indentation tabs to main clean codes. Most advance IDEs  Consistently format code blocks, statements, and function definitions to enhance readability.
 
-Naming Conventions: Provide guidelines for naming variables, functions, classes, and other code entities. Specify conventions such as camel case, snake case, or any other naming style preferred for different types of identifiers.
+> * **Naming Conventions**: Provide guidelines for naming variables, functions, classes, and other code entities. Specify conventions such as camel case, snake case, or any other naming style preferred for different types of identifiers.
 
-Comments: Encourage the use of comments to explain complex logic, provide context, and clarify the purpose of code sections. Specify guidelines on comment placement, style, and language.
+> * **Comments**: Adopt the use of comments to explain complex logic, provide context, and clarify the purpose of code sections.
 
-Function and Method Design: Define guidelines for designing functions and methods. Encourage small, focused functions with single responsibilities. Specify conventions for parameter naming, return values, and error handling.
+> * **Function and Method Design**: Define guidelines for designing functions and methods. Encourage small, focused functions with single responsibilities. Specify conventions for parameter naming, return values, and error handling.
 
 Error Handling: Establish standards for handling errors and exceptions. Define when and how to use try-catch blocks, error codes, or custom exception classes. Encourage informative error messages and appropriate logging practices.
 
