@@ -114,7 +114,7 @@ Coding standards help maintain consistency and readability in the codebase and a
 
 > * **Use Strong and Unique Passwords**: Ensure that your GitHub account password is strong and unique, using a combination of upper and lowercase letters, numbers, and special characters. Avoid reusing passwords across multiple platforms.
 
-> * **Secure Code and Configuration**: Avoid committing sensitive information, such as passwords, API keys, or database credentials, to public repositories. Utilize environment variables or configuration files to store sensitive data separately and exclude them from version control. Data displayed in Jupyter/R notebooks should also be cleared away before checking in the file
+> * **Secure Code and Configuration**: Avoid committing sensitive information, such as passwords, API keys, or database credentials, to public repositories. Utilize environment variables or configuration files to store sensitive data separately and exclude them from version control. **Data displayed in Jupyter/R notebooks should also be cleared away before checking in the file**
 
 > * **Regularly Update Dependencies**: Keep your dependencies up to date by regularly updating libraries and packages used in your codebase. Outdated dependencies may contain vulnerabilities that can be exploited by attackers.
 
