@@ -104,3 +104,27 @@ Community Engagement:
 ## Access Control
 ## Documentation Standards
 ## Coding Standards
+
+Indentation and Formatting: Specify the preferred indentation style (spaces or tabs) and the number of spaces or tabs to be used for indentation. Consistently format code blocks, statements, and function definitions to enhance readability.
+
+Naming Conventions: Provide guidelines for naming variables, functions, classes, and other code entities. Specify conventions such as camel case, snake case, or any other naming style preferred for different types of identifiers.
+
+Comments: Encourage the use of comments to explain complex logic, provide context, and clarify the purpose of code sections. Specify guidelines on comment placement, style, and language.
+
+Function and Method Design: Define guidelines for designing functions and methods. Encourage small, focused functions with single responsibilities. Specify conventions for parameter naming, return values, and error handling.
+
+Error Handling: Establish standards for handling errors and exceptions. Define when and how to use try-catch blocks, error codes, or custom exception classes. Encourage informative error messages and appropriate logging practices.
+
+Code Organization: Recommend a logical organization of code files and modules within the repository. Specify guidelines for structuring directories, packages, and namespaces. Encourage modular design principles and separation of concerns.
+
+Documentation: Stress the importance of code documentation. Encourage developers to document function signatures, purpose, inputs, outputs, and any relevant assumptions or constraints. Specify the preferred style for documenting code using comments or external documentation files.
+
+Code Reusability: Promote code reuse by providing guidelines for writing reusable code components. Encourage the use of functions, classes, and libraries to encapsulate common functionality that can be easily reused across the project.
+
+Testing: Encourage the practice of writing automated tests for code validation. Specify guidelines for unit tests, integration tests, and code coverage. Promote the use of testing frameworks and provide examples of writing effective tests.
+
+Version Control: Provide guidelines on version control practices. Encourage the use of branches, proper commit messages, and pull request guidelines. Specify rules for branch naming and merging strategies.
+
+External Dependencies: Specify guidelines for managing external dependencies, including package managers and versioning. Encourage the use of virtual environments or package-lock files to ensure reproducibility and avoid conflicts.
+
+Security: Highlight security considerations and best practices. Specify guidelines for handling sensitive data, input validation, and protection against common security vulnerabilities.
