@@ -96,16 +96,39 @@ To review the Policy Framework for the use of GitHub within the government, plea
 > * Choose an appropriate open-source license for your project and clearly specify it in your repository. 
 > * Understand the terms and conditions of the license and ensure compliance with the chosen license throughout the project.
 
-Community Engagement: 
+### Community Engagement: 
 > * Foster a positive and inclusive community around your project. 
 > * Be responsive to issues, pull requests, and discussions. 
 > * Encourage open communication, respect diverse opinions, and provide clear guidelines for contributing.
 
 ## Access Control
 ## Documentation Standards
-## Coding Standards
 
-Indentation and Formatting: Specify the preferred indentation style (spaces or tabs) and the number of spaces or tabs to be used for indentation. Consistently format code blocks, statements, and function definitions to enhance readability.
+
+## Coding Standards
+Coding standards help maintain consistency and readability in the codebase and also help to prevent code security vulnerability and privacy incidences. For this repo, here are specific standards to guide our practice:
+
+### Security: 
+
+> * **Enable Two-Factor Authentication (2FA)**: Enable 2FA for your GitHub account to provide an additional layer of security. This requires users to provide a second form of authentication, such as a code from a mobile app or a physical security key, in addition to their password.
+
+> * **Use Strong and Unique Passwords**: Ensure that your GitHub account password is strong and unique, using a combination of upper and lowercase letters, numbers, and special characters. Avoid reusing passwords across multiple platforms.
+
+> * **Secure Code and Configuration**: Avoid committing sensitive information, such as passwords, API keys, or database credentials, to public repositories. Utilize environment variables or configuration files to store sensitive data separately and exclude them from version control. Data displayed in Jupyter/R notebooks should also be cleared away before checking in the file
+
+> * **Regularly Update Dependencies**: Keep your dependencies up to date by regularly updating libraries and packages used in your codebase. Outdated dependencies may contain vulnerabilities that can be exploited by attackers.
+
+> * **Code Reviews**: Participate in code reviews within our team to identify and address security vulnerabilities or coding mistakes. Multiple sets of eyes on the code can help identify potential security risks and improve the overall quality of the codebase.
+
+> * **Monitor and Respond to Security Alerts**: GitHub provides security alerts for known vulnerabilities in your repository's dependencies. Actively monitor these alerts and promptly address any identified vulnerabilities by updating to patched versions or finding alternative solutions.
+
+> * **Secure Communication Channels**: Use secure communication channels, such as HTTPS, when interacting with GitHub repositories and services. Avoid using unsecured protocols like HTTP for sensitive operations.
+
+> * **Educate and Train Team Members**: Attend trainings (internal and external) about security best practices when using GitHub. Watch out for news about security risks and follow secure development practices.
+
+> * **Report Security Vulnerabilities**: If you discover a security vulnerability in GitHub, promptly report it to GitHub's security team and follow their responsible disclosure process. This helps protect the community and allows for timely mitigation.
+
+### Indentation and Formatting: Specify the preferred indentation style (spaces or tabs) and the number of spaces or tabs to be used for indentation. Consistently format code blocks, statements, and function definitions to enhance readability.
 
 Naming Conventions: Provide guidelines for naming variables, functions, classes, and other code entities. Specify conventions such as camel case, snake case, or any other naming style preferred for different types of identifiers.
 
@@ -127,4 +150,3 @@ Version Control: Provide guidelines on version control practices. Encourage the 
 
 External Dependencies: Specify guidelines for managing external dependencies, including package managers and versioning. Encourage the use of virtual environments or package-lock files to ensure reproducibility and avoid conflicts.
 
-Security: Highlight security considerations and best practices. Specify guidelines for handling sensitive data, input validation, and protection against common security vulnerabilities.
