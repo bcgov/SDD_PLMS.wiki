@@ -1,30 +1,32 @@
 
 # [ Ad hoc Analysis](https://github.com/bcgov/SDD_PLMS/tree/main/1_AdHoc_Analysis)
 * Sanction Analysis
-* CERB/EI
 #
 # [Projects](https://github.com/bcgov/SDD_PLMS/tree/main/2_Projects)
 ## <ins> Data Architecture </ins>
 ### Data Foundation: 
 * Dimensional modeling of CDW data for Data Story and Advance Analytics
 ### Data curation: 
-* ETL data into model dimensional model emerged on PLMS_User schema
+* ETL data into dimensional model emerged on PLMS_User schema
 #
 ## <ins> Metadata Management </ins>
 #
 ## <ins> Data Analytics </ins>
 ### Historical Analytics: 
-* Reporting, Dashboarding, KPI
+> Such as reporting, dashboarding, KPIs
 * Data Story: Research Questions
 ### Explanatory Analytics: 
-* Inferential statistics, Experimentation, Analytical Modelling
+> Such as inferential statistics, experimentation, analytical modelling
+* CERB/EI
+
 ### Predictive Analysis: 
-* ML, Optimization, Forecasting
+> Such as ML, optimization, forecasting
+
 ### Prescriptive Analytics: 
-* Automated data-driven decision making, AI
+> Such as automated data-driven decision making, AI
 #
 ## <ins> Process Automation </ins>
-* Automate Production
+* Production automation
 #
 # [Production](https://github.com/bcgov/SDD_PLMS/tree/main/3_Productions)
 * Quality Consult Review
